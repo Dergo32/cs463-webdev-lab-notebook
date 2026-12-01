@@ -48,7 +48,7 @@ const fetchCatFacts = async function () {
     console.error('Error fetching cat facts:', error);
   } finally {
     const loading = document.querySelector('.loading-container');
-    loading.setAttribute('class', 'display-none');
+    loading.setAttribute('class', 'loading-container display-none');
   }
 };
 
