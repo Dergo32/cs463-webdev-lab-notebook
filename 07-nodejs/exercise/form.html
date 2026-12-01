@@ -15,14 +15,30 @@
   >
     <main class="container w-50 aling-items-center p-4 bg-light">
       <h1 class="mb-4 text-center">Form Submission</h1>
+
+      <!-- we need to make sure all inputs in the form
+       have a name attribute, or no data will actually be sent
+       to the server. This is the name value pair -->
       <form method="post" action="/formExerciseSubmit">
         <div class="mb-3">
-          <label class="form-label">Name</label>
-          <input type="text" class="form-control" />
+          <!-- we also need to make sure the labels are properly associated with 
+           the inputs -->
+          <label for="name_textbox" class="form-label">Name</label>
+          <input
+            type="text"
+            class="form-control"
+            name="nameInput"
+            id="name_textbox"
+          />
         </div>
         <div class="mb-3">
-          <label class="form-label">Email address</label>
-          <input type="email" class="form-control" />
+          <label for="email_textbox" class="form-label">Email address</label>
+          <input
+            type="email"
+            class="form-control"
+            name="emailInput"
+            id="email_textbox"
+          />
         </div>
         <button type="submit" class="btn btn-primary w-100">Submit</button>
       </form>
